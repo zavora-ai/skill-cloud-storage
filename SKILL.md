@@ -1,33 +1,9 @@
 ---
 name: cloud-storage
 description: Orchestrate cloud storage operations — list buckets, upload/download files, generate presigned URLs, copy/move objects, search across storage, and monitor usage. Use when uploading files, downloading objects, sharing files via presigned URLs, organizing storage, searching for files, or checking storage usage.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-storage server connected (AWS S3, Google Cloud Storage, Cloudflare R2, MinIO, or any S3-compatible provider).
-allowed-tools:
-  - list_buckets
-  - list_objects
-  - get_object_info
-  - download_object
-  - generate_presigned_url
-  - upload_object
-  - copy_object
-  - move_object
-  - delete_object
-  - create_bucket
-  - search_objects
-  - get_storage_usage
-tags:
-  - infrastructure
-  - storage
-  - s3
-  - cloud
-  - files
-  - buckets
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [list_buckets, list_objects, get_object_info, download_object, generate_presigned_url, upload_object, copy_object, move_object, delete_object, create_bucket, search_objects, get_storage_usage]
 metadata:
   author: Zavora AI
   mcp-server: mcp-storage
